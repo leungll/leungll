@@ -19,7 +19,7 @@
 ---
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-199%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-199%20hrs%2043%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -34,21 +34,21 @@
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 mins (96.91%)
+⏱ AI Coding Time: 33 mins (99.68%)
 
-✍️ 12 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,123 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 151,225 Input Tokens, 10,785 Output Tokens
+🔤 799,737 Input Tokens, 117,819 Output Tokens
 
-💵 $1.13 Estimated AI Cost This Week
+💵 $7.17 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 4 AI Prompts
+🧠 5 AI Sessions, 11 AI Prompts
 
-Opus                     12 lines            ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿   100.00 % 
+Opus                     1,123 lines         ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 53 characters per prompt
+📚 Verbose Prompter — average 2,944 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
