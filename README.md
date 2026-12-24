@@ -34,22 +34,22 @@
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 45 mins (100.0%)
+⏱ AI Coding Time: 24 mins (100.0%)
 
-✍️ 1,554 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 443 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 815,170 Input Tokens, 174,600 Output Tokens
+🔤 328,109 Input Tokens, 79,032 Output Tokens
 
-💵 $8.24 Estimated AI Cost This Week
+💵 $3.21 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 10 AI Prompts
+🧠 3 AI Sessions, 6 AI Prompts
 
-Opus                     1,554 lines         ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿   100.00 % 
+Opus                     443 lines           ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿   100.00 % 
 GPT                      0 lines             ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,275 characters per prompt
+📝 Concise Prompter — average 171 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
